@@ -42,7 +42,7 @@ module.exports = grammar({
 
     // `fmt.Sprintf("%[2]d %[1]d\n", 11, 22)`
     explicit_argument_index: _ => /[0-9]+/,
-    explicit_argument_index_expr: _ => seq("[", $.argument_index, "]"),
+    explicit_argument_index_expr: $ => seq("[", $.explicit_argument_index, "]"),
 
     // "Either or both of the flags may be replaced with the character '*', causing their values to be obtained from the next operand (preceding the one to format), which must be of type int."
     //

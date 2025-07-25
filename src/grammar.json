@@ -59,7 +59,7 @@
           "members": [
             {
               "type": "SYMBOL",
-              "name": "explicit_argument_index"
+              "name": "explicit_argument_index_expr"
             },
             {
               "type": "BLANK"
@@ -85,6 +85,10 @@
       ]
     },
     "explicit_argument_index": {
+      "type": "PATTERN",
+      "value": "[0-9]+"
+    },
+    "explicit_argument_index_expr": {
       "type": "SEQ",
       "members": [
         {
@@ -92,13 +96,8 @@
           "value": "["
         },
         {
-          "type": "ALIAS",
-          "content": {
-            "type": "PATTERN",
-            "value": "[0-9]+"
-          },
-          "named": false,
-          "value": "argument_index"
+          "type": "SYMBOL",
+          "name": "explicit_argument_index"
         },
         {
           "type": "STRING",

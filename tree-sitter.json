@@ -8,7 +8,7 @@
       "file-types": [
         ".go-format-string"
       ],
-      "injection-regex": "^go-format-string$",
+      "injection-regex": "^go-format-string$"
     }
   ],
   "metadata": {

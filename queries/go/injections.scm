@@ -19,11 +19,13 @@
     operand: (identifier) @_module
     field: (field_identifier) @_func)
   arguments: (argument_list
-    [(identifier) (interpreted_string_literal)]
+    ; [(identifier) (interpreted_string_literal)]
+    (_)
+    ; (identifier)
     .
     (interpreted_string_literal) @injection.content))
   (#eq? @_module "fmt")
-  (#any-of? @_func "Fprintf" "Fscanf" "Sccanf")
+  (#any-of? @_func "Fprintf" "Fscanf" "Sscanf")
   (#set! injection.language "go-format-string"))
 
 ; https://pkg.go.dev/log#Printf

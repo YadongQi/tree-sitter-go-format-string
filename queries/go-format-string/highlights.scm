@@ -16,6 +16,7 @@
 (verb) @type
 
 "." @punctuation.delimiter
+"%" @punctuation.special
 
 [
   "["

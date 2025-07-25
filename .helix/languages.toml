@@ -1,0 +1,11 @@
+
+[[language]]
+name = "go-format-string"
+scope = "source.go-format-string"
+file-types = []
+injection-regex = "go-format-string"
+
+
+[[grammar]]
+name = "go-format-string"
+source = { git = "https://codeberg.org/kpbaks/tree-sitter-go-format-string", rev = "d44cc2aa33ca2cfa65470a9b152a8f36b5dd2802" }

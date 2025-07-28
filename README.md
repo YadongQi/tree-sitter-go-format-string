@@ -2,9 +2,17 @@
 
 tree-sitter grammar for Go's format string syntax e.g. `fmt.Sprintf` and `log.Panicf`.
 
-## Example
+## Showcase
+
+Editor: [Helix](https://helix-editor.com/)
 
 ![showcase](./docs/showcase.png)
+
+## Editor Support
+
+| Editor | Supported |
+|--- | --- |
+| [Helix](https://helix-editor.com/) | Merged in [`22e60d6`](https://github.com/helix-editor/helix/commit/22e60d6a7184a38e79ca8a3af7df90af067c7f51) |
 
 ## Resources referenced
 

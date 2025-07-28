@@ -89,6 +89,7 @@ module.exports = grammar({
       "U", //	Unicode format: U+1234; same as "U+%04X"
       "s", // string
       "p", //	address of 0th element in base 16 notation, with leading 0x
+      "w", // error in fmt.Errorf
     ),
 
     escaped_percent_sign: _ => "%%",

@@ -36,7 +36,7 @@ module.exports = grammar({
       // Therefore we can simply use `repeat()` instead of writing an external scanner
       repeat($.flag),
       optional($.explicit_argument_index_expr),
-      optional($.width_and_precision),
+      optional($._width_and_precision),
       $.verb,
     ),
 
@@ -58,12 +58,17 @@ module.exports = grammar({
     asterisk: _ => "*",
     width: $ => choice($.asterisk, /[0-9]+/),
     precision: $ => choice($.asterisk, /[0-9]*/),
-    width_and_precision: $ =>
+    _width_and_precision: $ =>
       choice(
+        // %8d
+        // %8.d
+        // %8.2f
         seq(
           $.width,
-          optional(seq(".", $.precision))
+          optional("."),
+          optional($.precision)
         ),
+        // %.2f
         seq(".", $.precision)
       ),
 

@@ -41,11 +41,15 @@
           "named": true
         },
         {
+          "type": "precision",
+          "named": true
+        },
+        {
           "type": "verb",
           "named": true
         },
         {
-          "type": "width_and_precision",
+          "type": "width",
           "named": true
         }
       ]
@@ -105,25 +109,6 @@
       "types": [
         {
           "type": "asterisk",
-          "named": true
-        }
-      ]
-    }
-  },
-  {
-    "type": "width_and_precision",
-    "named": true,
-    "fields": {},
-    "children": {
-      "multiple": true,
-      "required": true,
-      "types": [
-        {
-          "type": "precision",
-          "named": true
-        },
-        {
-          "type": "width",
           "named": true
         }
       ]

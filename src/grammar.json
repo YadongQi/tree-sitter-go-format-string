@@ -71,7 +71,7 @@
           "members": [
             {
               "type": "SYMBOL",
-              "name": "width_and_precision"
+              "name": "_width_and_precision"
             },
             {
               "type": "BLANK"
@@ -135,7 +135,7 @@
         }
       ]
     },
-    "width_and_precision": {
+    "_width_and_precision": {
       "type": "CHOICE",
       "members": [
         {
@@ -149,17 +149,20 @@
               "type": "CHOICE",
               "members": [
                 {
-                  "type": "SEQ",
-                  "members": [
-                    {
-                      "type": "STRING",
-                      "value": "."
-                    },
-                    {
-                      "type": "SYMBOL",
-                      "name": "precision"
-                    }
-                  ]
+                  "type": "STRING",
+                  "value": "."
+                },
+                {
+                  "type": "BLANK"
+                }
+              ]
+            },
+            {
+              "type": "CHOICE",
+              "members": [
+                {
+                  "type": "SYMBOL",
+                  "name": "precision"
                 },
                 {
                   "type": "BLANK"
